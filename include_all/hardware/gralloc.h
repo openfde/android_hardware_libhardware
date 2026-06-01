@@ -346,13 +346,6 @@ typedef struct gralloc_module_t {
     /* reserved for future use */
     void* reserved_proc[1];
 
-    /*
-     *(*need_covert_format)() is called when a buffer should be covert to rgb565
-     *
-     */
-    int (*need_covert_format)(struct gralloc_module_t const* module,
-            buffer_handle_t handle);
-
 } gralloc_module_t;
 
 /*****************************************************************************/
